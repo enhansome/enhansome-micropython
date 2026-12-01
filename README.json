@@ -1269,7 +1269,7 @@
                     "id": 628000508,
                     "language": "C",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-29T15:00:27Z",
+                    "last_commit": "2026-11-30T23:42:53Z",
                     "open_issues": 3,
                     "owner": "BrianPugh",
                     "repo": "tamp",
@@ -1381,10 +1381,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-29T10:24:35Z",
-                    "open_issues": 99,
+                    "open_issues": 102,
                     "owner": "diybitcoinhardware",
                     "repo": "embit",
-                    "stars": 121,
+                    "stars": 122,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:02:05.246Z"
@@ -2184,7 +2184,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2023-02-18T17:59:57Z",
-                    "open_issues": 19,
+                    "open_issues": 20,
                     "owner": "inmcm",
                     "repo": "micropyGPS",
                     "stars": 391,
@@ -6705,7 +6705,7 @@
                     "open_issues": 4,
                     "owner": "antirez",
                     "repo": "uc8151_micropython",
-                    "stars": 170,
+                    "stars": 171,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:02:05.246Z"
@@ -6961,7 +6961,7 @@
                     "open_issues": 9,
                     "owner": "peterhinch",
                     "repo": "micropython-font-to-py",
-                    "stars": 475,
+                    "stars": 476,
                     "topics": [
                       "fonts",
                       "micropython",
@@ -6986,7 +6986,7 @@
                     "open_issues": 9,
                     "owner": "peterhinch",
                     "repo": "micropython-font-to-py",
-                    "stars": 475,
+                    "stars": 476,
                     "topics": [
                       "fonts",
                       "micropython",
@@ -7346,6 +7346,48 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "RV565",
+                  "description": "Native module and C library for playing frame-independent RGB565 video on SPI displays such as the ST7789.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Frame-independent RGB565 video for ESP32-S3 and RP2350 SPI displays — dual-core decode + DMA pipeline (arXiv:2610.35935)",
+                    "homepage": "https://falera.elixpo.com/rv565/convert/",
+                    "id": 1440694230,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-11-23T16:51:56Z",
+                    "open_issues": 10,
+                    "owner": "elixpo",
+                    "repo": "rv565",
+                    "stars": 5,
+                    "topics": [
+                      "arduino-library",
+                      "dma",
+                      "embedded",
+                      "esp-idf-component",
+                      "esp32",
+                      "esp32s3",
+                      "falera-badge",
+                      "faleraos",
+                      "microcontroller",
+                      "micropython",
+                      "oreo-badge",
+                      "pico-sdk",
+                      "platformio",
+                      "raspberry-pi-pico",
+                      "rgb565",
+                      "rp2350",
+                      "spi-display",
+                      "st7789",
+                      "video",
+                      "video-player"
+                    ]
+                  },
+                  "first_seen": "2026-11-21T20:55:30.881Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "MicroPython_UPLOT",
                   "description": "MicroPython Small Graphics Framework.",
                   "children": [],
@@ -7378,48 +7420,6 @@
                     ]
                   },
                   "first_seen": "2026-08-29T00:02:05.246Z"
-                },
-                {
-                  "node_type": "item",
-                  "title": "RV565",
-                  "description": "Native module and C library for playing frame-independent RGB565 video on SPI displays such as the ST7789.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Frame-independent RGB565 video for ESP32-S3 and RP2350 SPI displays — dual-core decode + DMA pipeline (arXiv:2610.35935)",
-                    "homepage": "https://falera.elixpo.com/rv565/convert/",
-                    "id": 1440694230,
-                    "language": "Python",
-                    "license": "MIT",
-                    "last_commit": "2026-11-23T16:51:56Z",
-                    "open_issues": 10,
-                    "owner": "elixpo",
-                    "repo": "rv565",
-                    "stars": 4,
-                    "topics": [
-                      "arduino-library",
-                      "dma",
-                      "embedded",
-                      "esp-idf-component",
-                      "esp32",
-                      "esp32s3",
-                      "falera-badge",
-                      "faleraos",
-                      "microcontroller",
-                      "micropython",
-                      "oreo-badge",
-                      "pico-sdk",
-                      "platformio",
-                      "raspberry-pi-pico",
-                      "rgb565",
-                      "rp2350",
-                      "spi-display",
-                      "st7789",
-                      "video",
-                      "video-player"
-                    ]
-                  },
-                  "first_seen": "2026-11-21T20:55:30.881Z"
                 }
               ],
               "description": null,
@@ -7440,11 +7440,11 @@
                     "id": 146632615,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T17:48:51Z",
+                    "last_commit": "2026-11-30T18:21:07Z",
                     "open_issues": 3,
                     "owner": "peterhinch",
                     "repo": "micropython-nano-gui",
-                    "stars": 672,
+                    "stars": 673,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:02:05.246Z"
@@ -7487,11 +7487,11 @@
                     "id": 374629205,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-24T17:25:57Z",
+                    "last_commit": "2026-11-30T18:20:24Z",
                     "open_issues": 12,
                     "owner": "peterhinch",
                     "repo": "micropython-micro-gui",
-                    "stars": 353,
+                    "stars": 354,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:02:05.246Z"
@@ -8210,7 +8210,7 @@
                     "open_issues": 4,
                     "owner": "rdagger",
                     "repo": "micropython-ili9341",
-                    "stars": 311,
+                    "stars": 313,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:02:05.246Z"
@@ -8309,7 +8309,7 @@
                     "open_issues": 24,
                     "owner": "russhughes",
                     "repo": "gc9a01_mpy",
-                    "stars": 217,
+                    "stars": 218,
                     "topics": [
                       "display-driver",
                       "driver",
@@ -9929,7 +9929,7 @@
                     "open_issues": 0,
                     "owner": "ierolsen",
                     "repo": "coffee-edition-kit",
-                    "stars": 7,
+                    "stars": 8,
                     "topics": [
                       "ai-agents",
                       "airprint",
@@ -19206,7 +19206,7 @@
             "open_issues": 0,
             "owner": "kritishmohapatra",
             "repo": "100_Days_100_IoT_Projects",
-            "stars": 1611,
+            "stars": 1616,
             "topics": [
               "100daysofcode",
               "adafruit",
@@ -19587,10 +19587,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T08:57:26Z",
-            "open_issues": 1599,
+            "open_issues": 1603,
             "owner": "micropython",
             "repo": "micropython",
-            "stars": 22246,
+            "stars": 22250,
             "topics": [
               "embedded",
               "microcontroller",
@@ -19613,10 +19613,10 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T08:57:26Z",
-            "open_issues": 1599,
+            "open_issues": 1603,
             "owner": "micropython",
             "repo": "micropython",
-            "stars": 22246,
+            "stars": 22250,
             "topics": [
               "embedded",
               "microcontroller",
@@ -19706,7 +19706,7 @@
                 "id": 304969957,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T12:47:19Z",
+                "last_commit": "2026-11-30T03:03:56Z",
                 "open_issues": 21,
                 "owner": "Josverl",
                 "repo": "micropython-stubs",
@@ -20060,8 +20060,8 @@
                 "id": 622698872,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-28T14:37:48Z",
-                "open_issues": 12,
+                "last_commit": "2026-12-01T01:48:36Z",
+                "open_issues": 8,
                 "owner": "micro-repl",
                 "repo": "micro-repl",
                 "stars": 166,
@@ -20353,10 +20353,10 @@
                     "language": "C",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-27T08:57:26Z",
-                    "open_issues": 1599,
+                    "open_issues": 1603,
                     "owner": "micropython",
                     "repo": "micropython",
-                    "stars": 22246,
+                    "stars": 22250,
                     "topics": [
                       "embedded",
                       "microcontroller",
@@ -20696,7 +20696,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:10:50.921Z",
+    "last_updated": "2026-12-01T05:51:50.557Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome MicroPython libraries, frameworks, software and resources.",
